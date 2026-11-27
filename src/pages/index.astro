@@ -1,0 +1,55 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base>
+  <main class="container hero">
+    <p class="hello">// olá, eu sou</p>
+    <h1>Cauã Mendes</h1>
+    <p class="role">Desenvolvedor Back-end · C# / .NET · SQL</p>
+    <p class="status">🚧 Portfólio em construção, volte em breve.</p>
+    <nav class="links">
+      <a href="https://github.com/cauamendesdev07">GitHub</a>
+      <a href="https://www.linkedin.com/in/cau%C3%A3-mendes-gomes-b9035b308/">LinkedIn</a>
+    </nav>
+  </main>
+</Base>
+
+<style>
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+
+  .hello {
+    margin: 0;
+    font-family: var(--font-mono);
+    color: var(--accent);
+  }
+
+  h1 {
+    margin: 0;
+    font-size: clamp(2.5rem, 8vw, 4.5rem);
+    line-height: 1.1;
+  }
+
+  .role {
+    margin: 0;
+    font-size: clamp(1.1rem, 3vw, 1.5rem);
+    color: var(--text-muted);
+  }
+
+  .status {
+    margin-top: 1.5rem;
+    color: var(--warning);
+  }
+
+  .links {
+    display: flex;
+    gap: 1.5rem;
+    font-family: var(--font-mono);
+  }
+</style>
