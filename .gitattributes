@@ -1,0 +1,8 @@
+# Padroniza quebras de linha em LF no repositório
+* text=auto eol=lf
+
+# Binários
+*.ico binary
+*.png binary
+*.jpg binary
+*.pdf binary
