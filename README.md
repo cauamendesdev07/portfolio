@@ -33,7 +33,7 @@ src/
 
 | Versão | Fase | Status |
 |---|---|---|
-| v0.1 | Fundação: setup, layout base, deploy | 🔄 |
+| v0.1 | Fundação: setup, layout base, deploy | ✅ |
 | v0.2 | Essencial: Hero, Sobre, Stack, Contato | 📌 |
 | v0.3 | Projetos | 📌 |
 | v0.4 | Trajetória: Experiência e Formação | 📌 |
